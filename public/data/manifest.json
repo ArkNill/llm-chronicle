@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "freeze_version": "MVP-v1",
+  "frozen_at_utc": "2026-12-22T05:16:26Z",
+  "schema_version": "0.2.0",
+  "license": "LicenseRef-MITNC-1.0",
+  "counts": {
+    "events": 301,
+    "before_chatgpt": 69,
+    "after_chatgpt": 232,
+    "entities": 270,
+    "claims": 438,
+    "sources": 421,
+    "bridges": 66
+  },
+  "event_by_era": {
+    "main-y0": 41,
+    "main-y1": 39,
+    "main-y2": 49,
+    "main-y3": 87,
+    "main-y4": 16,
+    "pre-g0": 27,
+    "pre-g1": 42
+  },
+  "files": {
+    "chronicle-bundle.json": {
+      "bytes": 815662,
+      "sha256": "4fc186bbea740bb5a1d5e81048fdb87c7c95c64dbd9c99f71167485effea74e9"
+    },
+    "bridge-map.json": {
+      "bytes": 34199,
+      "sha256": "229dd3586b39fa41e08f1fd2c6dac71710978629d146441ec47d706536dc954b"
+    },
+    "llms-chronicle.jsonl": {
+      "bytes": 172586,
+      "sha256": "604017076723c2fb945e8c025bcf3db0225595a022f973d589f4a6e22020a593"
+    }
+  }
+}

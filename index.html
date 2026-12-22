@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LLM 연대기 &amp; 위키 · Before / After ChatGPT (301 Primary-Verified Events)</title>
+    <meta
+      name="description"
+      content="1943~2026 LLM 연대기·기술 발전기·인물·기업·아키텍처 인터랙티브 대시보드 &amp; 위키 (301 E3 1차 출처 검증 사건, 270 엔티티, 5대 아키텍처 계보, Open-Weight Model Ark 양방향 브리지)"
+    />
+    <link rel="alternate" type="text/plain" href="./llms.txt" title="LLMs Guide" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "LLM Chronicle & Wiki (1943–2026)",
+        "alternateName": "LLM 연대기 & 위키",
+        "description": "Primary-source verified interactive dual-tier LLM timeline (Before/After ChatGPT), architecture lineages, and entity wiki covering 301 E3 events, 270 entities, 438 claims, 421 primary sources, and 66 Open-Weight Model Ark bridges. Original code and summaries under MITNC-1.0.",
+        "url": "https://arknill.github.io/llm-chronicle/",
+        "version": "1.0.0",
+        "inLanguage": ["ko", "en"],
+        "license": "https://arknill.github.io/llm-chronicle/LICENSE.txt",
+        "isAccessibleForFree": true,
+        "creator": {
+          "@type": "Person",
+          "name": "ArkNill",
+          "url": "https://github.com/ArkNill"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "Compact LLM/Agent Chronicle Index (JSONL, 301 events)",
+            "encodingFormat": "application/x-ndjson",
+            "contentUrl": "https://arknill.github.io/llm-chronicle/data/llms-chronicle.jsonl"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "Chronicle Bundle (JSON)",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://arknill.github.io/llm-chronicle/data/chronicle-bundle.json"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "3-Site Bridge Map (JSON)",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://arknill.github.io/llm-chronicle/data/bridge-map.json"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "LLMs Guide (llms.txt)",
+            "encodingFormat": "text/plain",
+            "contentUrl": "https://arknill.github.io/llm-chronicle/llms.txt"
+          }
+        ]
+      }
+    </script>
+    <script id="chronicle-boot">
+      (function () {
+        var r = document.documentElement;
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var normLang = function (v) {
+            if (!v) return "";
+            var s = String(v).trim().toLowerCase();
+            if (s === "en") return "en";
+            if (s === "ko" || s === "kr") return "ko";
+            return "";
+          };
+          var lang = normLang(params.get("lang"));
+          if (!lang) {
+            try {
+              lang = normLang(localStorage.getItem("arknill_chronicle_lang_v1")) || normLang(localStorage.getItem("open_weight_ark_lang_v1"));
+            } catch (e) {}
+          }
+          if (!lang) lang = "ko";
+          r.lang = lang;
+          document.title =
+            lang === "en"
+              ? "LLM Chronicle & Wiki · Before / After ChatGPT (1943–2026)"
+              : "LLM 연대기 & 위키 · Before / After ChatGPT (1943–2026)";
+          var themeParam = params.get("theme");
+          var theme = themeParam === "light" || themeParam === "dark" ? themeParam : "";
+          if (!theme) {
+            try {
+              var stored = localStorage.getItem("arknill_chronicle_theme_v1") || localStorage.getItem("open_weight_ark_theme_v1");
+              theme = stored === "light" ? "light" : "dark";
+            } catch (e) {
+              theme = "dark";
+            }
+          }
+          r.dataset.theme = theme;
+          if (params.get("embed") === "1") {
+            r.dataset.embed = "1";
+          }
+        } catch (e) {
+          r.lang = "ko";
+          r.dataset.theme = "dark";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width:720px;margin:2rem auto;padding:1.5rem;font-family:system-ui,sans-serif;line-height:1.6;">
+        <h1>LLM Chronicle &amp; Wiki (1943–2026)</h1>
+        <p>JavaScript is required for the interactive timeline and wiki. Machine-readable endpoints are available without JavaScript:</p>
+        <ul>
+          <li><a href="./llms.txt">llms.txt (Agent &amp; LLM Guide)</a></li>
+          <li><a href="./data/llms-chronicle.jsonl">data/llms-chronicle.jsonl (301 Verified Events)</a></li>
+          <li><a href="./data/chronicle-bundle.json">data/chronicle-bundle.json</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

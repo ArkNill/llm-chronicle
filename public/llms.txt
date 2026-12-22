@@ -1,0 +1,32 @@
+# LLM Chronicle & Wiki (1943–2026)
+
+> Primary-source verified interactive dual-tier LLM timeline (Before/After ChatGPT), 5-track architecture lineages, and entity wiki: 301 E3 events (69 Before ChatGPT, 232 After ChatGPT), 270 entities, 438 claims, 421 primary sources, and 66 Open-Weight Model Ark bridges. 100% static client-side, click-based language/theme switcher (zero browser/hardware probing).
+
+License: MITNC-1.0 (LicenseRef-MITNC-1.0; see Section 2) — https://arknill.github.io/llm-chronicle/LICENSE.txt (original code and summaries only; cited papers, announcements, and filings keep their original copyrights).
+Crawler Policy: https://arknill.github.io/llm-chronicle/robots.txt (Anthropic crawlers disallowed).
+Editorial Policy: Non-filtered historical indexing across all major open-weight and frontier labs (link-only primary citations).
+
+## Endpoints
+- Web App: https://arknill.github.io/llm-chronicle/
+- GitHub: https://github.com/ArkNill/llm-chronicle
+- Compact JSONL (301 events, LLM/agent default): https://arknill.github.io/llm-chronicle/data/llms-chronicle.jsonl
+- Full Public Bundle (JSON): https://arknill.github.io/llm-chronicle/data/chronicle-bundle.json
+- 3-Site Bridge Map (JSON): https://arknill.github.io/llm-chronicle/data/bridge-map.json
+- Manifest & Checksums (JSON): https://arknill.github.io/llm-chronicle/data/manifest.json
+
+## Hash Deep-Links & Embed Widget
+- Dual-tier timeline: https://arknill.github.io/llm-chronicle/?lang=en#/timeline
+- Era focus: https://arknill.github.io/llm-chronicle/?lang=en#/era/<era_id_or_YYYY>
+- Architecture lineage: https://arknill.github.io/llm-chronicle/?lang=en#/lineage/<track_or_family_id>
+- Entity / person wiki: https://arknill.github.io/llm-chronicle/?lang=en#/person/<slug>
+- Event / model detail: https://arknill.github.io/llm-chronicle/?lang=en#/event/<event_id>
+- Lightweight embed widget: https://arknill.github.io/llm-chronicle/?embed=1&lineage=<id>&era=<YYYY>&lang=en
+
+## Companion Sites (Same Origin)
+- Blog & Portfolio: https://arknill.github.io/
+- Open-Weight Model Ark: https://arknill.github.io/open-weight-model-ark-202612/
+
+## Key Fields (llms-chronicle.jsonl)
+- `id`, `date` (pure UTC ISO calendar string, never timezone-shifted), `precision` (`day|month|year|range`), `role`
+- `tier` (`before_chatgpt|after_chatgpt`), `era` (`pre-g0|pre-g1|main-y0..main-y4`), `type`, `title_en`, `title_ko`
+- `actors`, `topics`, `grade` (`E3`), `urls` (primary HTTPS citations), `ark` (Model Ark bridge targets)

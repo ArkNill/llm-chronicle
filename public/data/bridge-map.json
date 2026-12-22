@@ -1,0 +1,1033 @@
+{
+  "version": "1.0.0",
+  "frozen_at_utc": "2026-12-22T05:16:26Z",
+  "sites": {
+    "blog": "https://arknill.github.io/",
+    "model_ark": "https://arknill.github.io/open-weight-model-ark-202612/",
+    "llm_chronicle": "https://arknill.github.io/llm-chronicle/"
+  },
+  "count": 66,
+  "bridges": [
+    {
+      "bridge_id": "br-arch-amazon-ergo-moe",
+      "chronicle_id": "ent-arch-amazon-ergo-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "amazon_ergo_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=amazon_ergo_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-audio-asr-tts",
+      "chronicle_id": "ent-arch-audio-asr-tts",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "audio_asr_tts",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=audio_asr_tts",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-audio-omni",
+      "chronicle_id": "ent-arch-audio-omni",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "audio_omni",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=audio_omni",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-bio-genomics-struct",
+      "chronicle_id": "ent-arch-bio-genomics-struct",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "bio_genomics_struct",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=bio_genomics_struct",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-cohere-command-a-moe",
+      "chronicle_id": "ent-arch-cohere-command-a-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "cohere_command_a_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=cohere_command_a_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-deepseek-v32-mla",
+      "chronicle_id": "ent-arch-deepseek-v32-mla",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "deepseek_v32_mla",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=deepseek_v32_mla",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-deepseek-v4-mla-dsa",
+      "chronicle_id": "ent-arch-deepseek-v4-mla-dsa",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "deepseek_v4_mla_dsa",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=deepseek_v4_mla_dsa",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-dense-gqa-std",
+      "chronicle_id": "ent-arch-dense-gqa-std",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "dense_gqa_std",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=dense_gqa_std",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-diffusion-llm-block",
+      "chronicle_id": "ent-arch-diffusion-llm-block",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "diffusion_llm_block",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=diffusion_llm_block",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-dit-image-mmdit",
+      "chronicle_id": "ent-arch-dit-image-mmdit",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "dit_image_mmdit",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=dit_image_mmdit",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-dit-video-3d",
+      "chronicle_id": "ent-arch-dit-video-3d",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "dit_video_3d",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=dit_video_3d",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-frontier-moe-1m",
+      "chronicle_id": "ent-arch-frontier-moe-1m",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "frontier_moe_1m",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=frontier_moe_1m",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-gemma4-swa-dense",
+      "chronicle_id": "ent-arch-gemma4-swa-dense",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "gemma4_swa_dense",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=gemma4_swa_dense",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-gemma4-swa-moe",
+      "chronicle_id": "ent-arch-gemma4-swa-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "gemma4_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=gemma4_swa_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-gen-3d-ovoxel-sdf",
+      "chronicle_id": "ent-arch-gen-3d-ovoxel-sdf",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "gen_3d_ovoxel_sdf",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=gen_3d_ovoxel_sdf",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-glm53-hybrid-mhc",
+      "chronicle_id": "ent-arch-glm53-hybrid-mhc",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "glm53_hybrid_mhc",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=glm53_hybrid_mhc",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-gpt-oss-swa-moe",
+      "chronicle_id": "ent-arch-gpt-oss-swa-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "gpt_oss_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=gpt_oss_swa_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-gui-cua-agent",
+      "chronicle_id": "ent-arch-gui-cua-agent",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "gui_cua_agent",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=gui_cua_agent",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-inkling2-looped-moe",
+      "chronicle_id": "ent-arch-inkling2-looped-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "inkling2_looped_moe",
+      "ark_roadmap_track": "moe",
+      "ark_roadmap_tracks": [
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=inkling2_looped_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-kimi-k31-kda-latent",
+      "chronicle_id": "ent-arch-kimi-k31-kda-latent",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "kimi_k31_kda_latent",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=kimi_k31_kda_latent",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-liquid-lfm-hybrid",
+      "chronicle_id": "ent-arch-liquid-lfm-hybrid",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "liquid_lfm_hybrid",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=liquid_lfm_hybrid",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-llama4-irope-moe",
+      "chronicle_id": "ent-arch-llama4-irope-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "llama4_irope_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=llama4_irope_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-math-formal-prover",
+      "chronicle_id": "ent-arch-math-formal-prover",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "math_formal_prover",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=math_formal_prover",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-mimo-v26-swa-moe",
+      "chronicle_id": "ent-arch-mimo-v26-swa-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "mimo_v26_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=mimo_v26_swa_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-minimax-m3-msa-moe",
+      "chronicle_id": "ent-arch-minimax-m3-msa-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "minimax_m3_msa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=minimax_m3_msa_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-mistral5-nemochonk-moe",
+      "chronicle_id": "ent-arch-mistral5-nemochonk-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "mistral5_nemochonk_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=mistral5_nemochonk_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-muse-glimmer-vlm",
+      "chronicle_id": "ent-arch-muse-glimmer-vlm",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "muse_glimmer_vlm",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=muse_glimmer_vlm",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-nemotron35-mamba2-moe",
+      "chronicle_id": "ent-arch-nemotron35-mamba2-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "nemotron35_mamba2_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=nemotron35_mamba2_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-ocr-document-vlm",
+      "chronicle_id": "ent-arch-ocr-document-vlm",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "ocr_document_vlm",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=ocr_document_vlm",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-qwen3-moe-gqa",
+      "chronicle_id": "ent-arch-qwen3-moe-gqa",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "qwen3_moe_gqa",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=qwen3_moe_gqa",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-qwen36-moe-gdn",
+      "chronicle_id": "ent-arch-qwen36-moe-gdn",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "qwen36_moe_gdn",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=qwen36_moe_gdn",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-qwen38-dense-gdn",
+      "chronicle_id": "ent-arch-qwen38-dense-gdn",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "qwen38_dense_gdn",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=qwen38_dense_gdn",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-qwen38-flash-next",
+      "chronicle_id": "ent-arch-qwen38-flash-next",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "qwen38_flash_next",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=qwen38_flash_next",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-qwen4-engram-moe",
+      "chronicle_id": "ent-arch-qwen4-engram-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "qwen4_engram_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=qwen4_engram_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-rag-encoder",
+      "chronicle_id": "ent-arch-rag-encoder",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "rag_encoder",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=rag_encoder",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-robotics-vla",
+      "chronicle_id": "ent-arch-robotics-vla",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "robotics_vla",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=robotics_vla",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-rwkv7-linear-rnn",
+      "chronicle_id": "ent-arch-rwkv7-linear-rnn",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "rwkv7_linear_rnn",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=rwkv7_linear_rnn",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-step-swa-moe",
+      "chronicle_id": "ent-arch-step-swa-moe",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "step_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=step_swa_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-ternary-dense",
+      "chronicle_id": "ent-arch-ternary-dense",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "ternary_dense",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=ternary_dense",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-vision-geo-foundation",
+      "chronicle_id": "ent-arch-vision-geo-foundation",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "vision_geo_foundation",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=vision_geo_foundation",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-arch-world-model-interactive",
+      "chronicle_id": "ent-arch-world-model-interactive",
+      "chronicle_kind": "architecture",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "world_model_interactive",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=world_model_interactive",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-alibaba-qwen4-35b-a3b-2026-to-1_4",
+      "chronicle_id": "ev-alibaba-qwen4-35b-a3b-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_4",
+      "ark_slug": "qwen4-35b-a3b",
+      "ark_family_id": "qwen4_engram_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/qwen4-35b-a3b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-amazon-ergo-1-1t-2026-to-1_152",
+      "chronicle_id": "ev-amazon-ergo-1-1t-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_152",
+      "ark_slug": "amazon-ergo-1-1t-a55b",
+      "ark_family_id": "amazon_ergo_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/amazon-ergo-1-1t-a55b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-cohere-transcribe-2-2026-to-1_95",
+      "chronicle_id": "ev-cohere-transcribe-2-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_95",
+      "ark_slug": "cohere-transcribe-2-0",
+      "ark_family_id": "audio_asr_tts",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/cohere-transcribe-2-0",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-deepseek-v3-2024-to-family-deepseek-v32-mla",
+      "chronicle_id": "ev-deepseek-v3-2024",
+      "chronicle_kind": "event",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "deepseek_v32_mla",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=deepseek_v32_mla",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-deepseek-v4-1-flash-1214-2026-to-1_16",
+      "chronicle_id": "ev-deepseek-v4-1-flash-1214-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_16",
+      "ark_slug": "deepseek-v4-1-flash-1214",
+      "ark_family_id": "deepseek_v4_mla_dsa",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/deepseek-v4-1-flash-1214",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-deepseek-v4-1-flash-2026-to-1_16",
+      "chronicle_id": "ev-deepseek-v4-1-flash-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "deepseek_v4_mla_dsa",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=deepseek_v4_mla_dsa",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-deepseek-v4-pro-2026-to-1_17",
+      "chronicle_id": "ev-deepseek-v4-pro-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_17",
+      "ark_slug": "deepseek-v4-pro",
+      "ark_family_id": "deepseek_v4_mla_dsa",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/deepseek-v4-pro",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-meta-llama-4-2025-to-1_171",
+      "chronicle_id": "ev-meta-llama-4-2025",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_171",
+      "ark_slug": "meta-llama-4-maverick-400b-a17b",
+      "ark_family_id": "llama4_irope_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/meta-llama-4-maverick-400b-a17b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-meta-llama-4-2025-to-1_172",
+      "chronicle_id": "ev-meta-llama-4-2025",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_172",
+      "ark_slug": "meta-llama-4-scout-109b-a17b",
+      "ark_family_id": "llama4_irope_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/meta-llama-4-scout-109b-a17b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-meta-muse-glimmer-30b-2026-to-1_157",
+      "chronicle_id": "ev-meta-muse-glimmer-30b-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_157",
+      "ark_slug": "meta-muse-glimmer-30b",
+      "ark_family_id": "muse_glimmer_vlm",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/meta-muse-glimmer-30b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-meta-muse-spark-open-2026-to-1_22",
+      "chronicle_id": "ev-meta-muse-spark-open-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_22",
+      "ark_slug": "muse-spark-open-816b-a42b",
+      "ark_family_id": "frontier_moe_1m",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/muse-spark-open-816b-a42b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-mistral-5-nemochonk-2026-to-1_150",
+      "chronicle_id": "ev-mistral-5-nemochonk-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_150",
+      "ark_slug": "mistral-5-flash-nemochonk-flash",
+      "ark_family_id": "mistral5_nemochonk_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/mistral-5-flash-nemochonk-flash",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-mistral-5-nemochonk-2026-to-1_151",
+      "chronicle_id": "ev-mistral-5-nemochonk-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_151",
+      "ark_slug": "mistral-5-nano-nemochonk-nano",
+      "ark_family_id": "mistral5_nemochonk_moe",
+      "ark_roadmap_track": "frontier_domains",
+      "ark_roadmap_tracks": [
+        "frontier_domains"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/mistral-5-nano-nemochonk-nano",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-mistral-large-4-2026-to-1_21",
+      "chronicle_id": "ev-mistral-large-4-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_21",
+      "ark_slug": "mistral-large-4-1t-a52b",
+      "ark_family_id": "frontier_moe_1m",
+      "ark_roadmap_track": null,
+      "ark_roadmap_tracks": [],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/mistral-large-4-1t-a52b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-moonshot-kimi-k3-1-pro-2026-to-1_20",
+      "chronicle_id": "ev-moonshot-kimi-k3-1-pro-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_20",
+      "ark_slug": "kimi-k3-1-pro",
+      "ark_family_id": "kimi_k31_kda_latent",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/kimi-k3-1-pro",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-nvidia-nemotron-3-5-2026-to-1_12",
+      "chronicle_id": "ev-nvidia-nemotron-3-5-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": null,
+      "ark_slug": null,
+      "ark_family_id": "nemotron35_mamba2_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/catalog?arch=nemotron35_mamba2_moe",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-openai-gpt-oss-2025-to-1_156",
+      "chronicle_id": "ev-openai-gpt-oss-2025",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_156",
+      "ark_slug": "openai-gpt-oss-20b",
+      "ark_family_id": "gpt_oss_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/openai-gpt-oss-20b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-openai-gpt-oss-2025-to-1_38",
+      "chronicle_id": "ev-openai-gpt-oss-2025",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_38",
+      "ark_slug": "openai-gpt-oss-120b",
+      "ark_family_id": "gpt_oss_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/openai-gpt-oss-120b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-qwen38-27b-gdn-dense-2026-to-1_5",
+      "chronicle_id": "ev-qwen38-27b-gdn-dense-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_5",
+      "ark_slug": "qwen3-8-27b",
+      "ark_family_id": "qwen38_dense_gdn",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/qwen3-8-27b",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-qwen38-flash-next-engram-2026-to-1_26",
+      "chronicle_id": "ev-qwen38-flash-next-engram-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_26",
+      "ark_slug": "qwen3-8-flash-next",
+      "ark_family_id": "qwen38_flash_next",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/qwen3-8-flash-next",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-tml-inkling-2-mini-2026-to-1_14",
+      "chronicle_id": "ev-tml-inkling-2-mini-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_14",
+      "ark_slug": "inkling-2-mini",
+      "ark_family_id": "inkling2_looped_moe",
+      "ark_roadmap_track": "moe",
+      "ark_roadmap_tracks": [
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/inkling-2-mini",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-xiaomi-mimo-v2-6-2026-to-1_23",
+      "chronicle_id": "ev-xiaomi-mimo-v2-6-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_23",
+      "ark_slug": "mimo-v2-6-pro-rl",
+      "ark_family_id": "mimo_v26_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/mimo-v2-6-pro-rl",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-xiaomi-mimo-v2-6-2026-to-1_24",
+      "chronicle_id": "ev-xiaomi-mimo-v2-6-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_24",
+      "ark_slug": "mimo-v2-6-flash-rl",
+      "ark_family_id": "mimo_v26_swa_moe",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "spec"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/mimo-v2-6-flash-rl",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-zhipu-glm-5-3-2026-to-1_18",
+      "chronicle_id": "ev-zhipu-glm-5-3-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_18",
+      "ark_slug": "glm-5-3",
+      "ark_family_id": "glm53_hybrid_mhc",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/glm-5-3",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    },
+    {
+      "bridge_id": "br-ev-zhipu-glm-5-3-2026-to-1_19",
+      "chronicle_id": "ev-zhipu-glm-5-3-2026",
+      "chronicle_kind": "event",
+      "ark_model_id": "1_19",
+      "ark_slug": "glm-5-3-flash",
+      "ark_family_id": "glm53_hybrid_mhc",
+      "ark_roadmap_track": "attn",
+      "ark_roadmap_tracks": [
+        "attn",
+        "moe",
+        "spec",
+        "engine"
+      ],
+      "ark_deeplink": "/open-weight-model-ark-202612/?lang=ko#/wb/glm-5-3-flash",
+      "blog_slug": null,
+      "verified_at": "2026-12-22"
+    }
+  ]
+}

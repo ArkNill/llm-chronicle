@@ -1,0 +1,34 @@
+{
+  "name": "llm-chronicle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLM Chronicle & Wiki — Interactive Dual-Tier Timeline (Before/After ChatGPT), Architecture Lineages & Entity Wiki (301 E3 Verified Events)",
+  "license": "LicenseRef-MITNC-1.0",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "data:sync": "python3 -I -B pipeline/sync_freeze_data.py",
+    "data:validate": "python3 -I -B pipeline/sync_freeze_data.py --validate-only"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "4.7.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "vitest": "2.1.9"
+  }
+}
